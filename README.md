@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة http_prober للغة APL
 
 مكتبة http_prober للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `http_prober`.
